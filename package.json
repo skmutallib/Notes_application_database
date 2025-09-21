@@ -1,0 +1,22 @@
+{
+  "name": "notes_app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skmutallib/Notes_application_database.git"
+  },
+  "author": "Mutallib Mustahin",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/skmutallib/Notes_application_database/issues"
+  },
+  "homepage": "https://github.com/skmutallib/Notes_application_database#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
